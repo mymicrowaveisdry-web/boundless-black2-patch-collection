@@ -11,6 +11,8 @@ Extras for Pokémon Boundless Black 2:
 
 **ORAS shiny rates:** ORAS keeps Boundless's DexNav roll and adds Omega Ruby/Alpha Sapphire checks: Search Level, Charm, 4% boost, every 5th, 50th, 100th.
 
+**v1.0.8 shiny odds:** Boundless v1.0.8 rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
+
 **Current:** Boundless v1.0.8, r14 (`patches/v1.0.8/`)
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions: `archive/`.
