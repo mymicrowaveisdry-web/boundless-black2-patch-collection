@@ -9,12 +9,13 @@ Extras for Pokémon Boundless Black 2:
 - Replace HMs through the Move Relearner
 - Ask before running from a wild shiny
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8)
+- Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8)
 - [Modern movesets](MODERN-MOVESETS.md): Gen 9 level-up and egg moves, trainer moves updated to match (v1.0.8)
 
 **ORAS shiny rates:** ORAS keeps Boundless's DexNav roll and adds Omega Ruby/Alpha Sapphire checks: Search Level, Charm, 4% boost, every 5th, 50th, 100th.
 
 **v1.0.8 shiny odds:** Boundless v1.0.8 rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.0.8, r17 (`patches/v1.0.8/`)
+**Current:** Boundless v1.0.8, r18 (`patches/v1.0.8/`)
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions: `archive/`.
