@@ -16,5 +16,7 @@ Apply one patch to the exact unmodified Boundless v1.0.9 ROM with SHA-256 `842e8
 | [only-level-cap](BoundlessCollection-v1.0.9-r19-only-level-cap.xdelta) | Level Cap in Options. ON keeps the badge cap. OFF removes it. | `711c4e4c32ff5dc178ca9bea671eee701c55fe44f4f9da09972521ac821da465` |
 | [only-modern-moves](BoundlessCollection-v1.0.9-r19-only-modern-moves.xdelta) | Modern level-up, egg and trainer moves. | `3f7ffefc2a945f7700c5daee44b76444c01a5044daffdc16392b8cfb3aaa1757` |
 
+Patch SHA-256 files are in [checksums](checksums/). To verify the full set, run `sha256sum -c checksums/SHA256SUMS` from this version folder.
+
 All ten packages passed structural validation and byte-identical xdelta round trips.
 The all-in-one build reproduced byte for byte. In melonDS 1.1 (DS mode), it reached the title, loaded a copy of a v1.0.8 save into Floccesy Ranch, and opened and scrolled Options through Level Cap. Full gameplay regression is pending.
