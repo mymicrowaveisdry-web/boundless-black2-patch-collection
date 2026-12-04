@@ -1,0 +1,19 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r20-only-hm-relearner.xdelta",
+ "patch_sha256": "78a4054fb2b5b164715ae1dfe4fd81c6c3939ffea692f2067234ffb5aa78baa3",
+ "patch_size": 479866,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "26787ce9dc5b3b2a4c42694607525e262a13c18656d4cfc60901ca2d132ddfc6",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "hm-relearner"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "move-relearner-forget-hm"
+ ]
+}

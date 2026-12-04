@@ -1,0 +1,19 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r20-only-dexnav-touch.xdelta",
+ "patch_sha256": "715d91316d6b70c269da02bfffcf1c1ba57ffd51d3dbf66b633b710fcb3d2942",
+ "patch_size": 473358,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "d54c083b2753e22ae872a703caac866ebc87ce96d95027c128e9290989fcdc1b",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "touch"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "dexnav-menu-touch"
+ ]
+}
