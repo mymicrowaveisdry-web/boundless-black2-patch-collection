@@ -1,0 +1,15 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r19-only-modern-moves.xdelta",
+ "patch_sha256": "3119fe3dae67b0400609c3456ddb8c2a7aeb64d6de17a8b32a20c99851ee334e",
+ "patch_size": 537089,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "3f7ffefc2a945f7700c5daee44b76444c01a5044daffdc16392b8cfb3aaa1757",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "modern-moves"
+ ],
+ "patches": []
+}
