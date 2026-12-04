@@ -19,6 +19,6 @@ DexNav encounters cap their rolled level at the active level cap minus one. For 
 | [Level Cap row](BoundlessCollection-v1.0.9-r20-only-level-cap.xdelta) | ON keeps the badge cap. OFF removes it. | `711c4e4c32ff5dc178ca9bea671eee701c55fe44f4f9da09972521ac821da465` |
 | [Modern movesets](BoundlessCollection-v1.0.9-r20-only-modern-moves.xdelta) | Modern level-up, egg and trainer moves. | `3f7ffefc2a945f7700c5daee44b76444c01a5044daffdc16392b8cfb3aaa1757` |
 
-Patch SHA-256 files are in [checksums](checksums/). Run `sha256sum -c checksums/SHA256SUMS` from this version folder.
+Patch SHA-256 files are in [checksums](checksums/). Run `sha256sum -c checksums/SHA256SUMS` from this version folder. See the [release records](release-records/) for each patch's base and output ROM hashes.
 
 All eleven packages passed structural validation and byte-identical xdelta round trips. The nine existing standalone packages rebuilt to their r19 ROM hashes. The owner confirmed the game boots. Further gameplay checks and unit tests are manual.
