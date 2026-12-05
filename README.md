@@ -1,5 +1,8 @@
 # Boundless Black 2 Extra Collection
 
+> [!IMPORTANT]
+> I originally made these patches for my own personal use. They've had limited testing, so bugs may occur. Please don't expect me to troubleshoot or fix issues with your ROM or save files.
+
 Extras for Pokémon Boundless Black 2:
 
 - Speed: instant text and bars, 2X/3X/5X
