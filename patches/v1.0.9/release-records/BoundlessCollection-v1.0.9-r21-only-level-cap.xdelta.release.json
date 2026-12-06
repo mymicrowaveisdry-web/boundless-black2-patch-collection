@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r21-only-level-cap.xdelta",
+ "patch_sha256": "cdfbd854f9cf256fe949629d3781e5c7242016ff644f6263f671e87118a640b0",
+ "patch_size": 480133,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "3fdbc86f50e6ed71b9d6478b750e09ead10a5a1c2732765c0b7796a10b83d44c",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "level-cap"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "level-cap-exp",
+  "level-cap-candy",
+  "level-cap-wrapper",
+  "options-panel"
+ ]
+}
