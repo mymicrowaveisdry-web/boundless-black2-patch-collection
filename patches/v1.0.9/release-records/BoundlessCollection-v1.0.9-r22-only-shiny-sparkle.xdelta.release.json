@@ -1,0 +1,26 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r22-only-shiny-sparkle.xdelta",
+ "patch_sha256": "0d811f561ca0e9d4ac32ddf82508ce95c6329c09e11a83414d41c393d5937514",
+ "patch_size": 697995,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "fa8045451f8606b6f74a2fd040d1949db3aa302fb7a7e961e8f3c3dc1fcacb2f",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "shiny"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "dexnav-search",
+  "phenomenon-update",
+  "dexnav-genwilds",
+  "field-run",
+  "field-run-alt",
+  "field-unload",
+  "field-unload-alt",
+  "options-panel"
+ ]
+}

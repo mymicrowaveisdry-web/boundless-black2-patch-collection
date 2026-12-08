@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r22-only-dexnav-odds.xdelta",
+ "patch_sha256": "e3d22a8df7e36856cf20e886d8eb552256a161c6abefe9793611ea619755a240",
+ "patch_size": 480678,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "e7ea9abe9d49441a1e801128bf6edeea33f3211c0984e7ffcb414cc333e9bc7c",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "dexnav-odds"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "dexnav-odds-roll",
+  "dexnav-odds-roll-guard",
+  "dexnav-odds-chain-guard",
+  "options-panel"
+ ]
+}
