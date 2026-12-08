@@ -1,8 +1,8 @@
 {
  "release_schema": 1,
  "patch": "BoundlessCollection-v1.0.9-r23-only-level-cap.xdelta",
- "patch_sha256": "aea31f4634b359deb57251d466d5f150ebec6599919786ccde514d83d358e4a1",
- "patch_size": 480152,
+ "patch_sha256": "e8026ef774fb7ff1d5970b9590a44b8068379fb58b5a1f9a972351b5ed62a76c",
+ "patch_size": 480153,
  "base_profile": "boundless-v1.0.9",
  "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
  "output_sha256": "039bb90ef68e2e4673ca3c0afba29fd39265eacc795deddd9d9cfb35f6f44c48",

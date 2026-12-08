@@ -1,8 +1,8 @@
 {
  "release_schema": 1,
  "patch": "BoundlessCollection-v1.0.9-r23-only-dexnav-level-cap.xdelta",
- "patch_sha256": "25bc23e26555ae6965dfc5f86de2ae4196e37eff715f84bb56ed648234812cb0",
- "patch_size": 473251,
+ "patch_sha256": "993b44d943146540387dc6471bb1108e4bd9c2ea895489eb3c1c8e19199c5e6e",
+ "patch_size": 473252,
  "base_profile": "boundless-v1.0.9",
  "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
  "output_sha256": "5e0bca258635a2ffe266767f45b0b101c1a115fa11cf6a3b4bdbdfb138ce5551",

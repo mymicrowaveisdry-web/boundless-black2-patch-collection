@@ -1,11 +1,11 @@
 {
  "release_schema": 1,
  "patch": "BoundlessCollection-v1.0.9-r23-all-in-one.xdelta",
- "patch_sha256": "3e53afcd4ec95b4f0abf701b3bf4f57c1f9c24a2ec4ef2c3fdb3d18d84974559",
- "patch_size": 1005361,
+ "patch_sha256": "1fc857e656cd0723ccaa00e897d61b4baa4de1facfc79a0119adf161ea1f5945",
+ "patch_size": 1005371,
  "base_profile": "boundless-v1.0.9",
  "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
- "output_sha256": "f08b539d90528ad6067595f166b5bcd508c5337516ba602d41ee390d211e8062",
+ "output_sha256": "fd231c213c25c1be75b6503938f1ea26e8c62a817bd304684805cf3d317355be",
  "round_trip": "verified byte-identical",
  "development_build": false,
  "features": [
@@ -50,7 +50,7 @@
   "move-relearner-forget-hm",
   "type-icons-command-select",
   "shiny-escape-confirmation",
-  "type-icons-bag-slot-name",
+  "type-icons-bag-slot-count",
   "options-panel",
   "dexnav-menu-odds-line",
   "dexnav-menu-touch",

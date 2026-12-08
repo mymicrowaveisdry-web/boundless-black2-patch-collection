@@ -1,8 +1,8 @@
 {
  "release_schema": 1,
  "patch": "BoundlessCollection-v1.0.9-r23-only-dexnav-odds.xdelta",
- "patch_sha256": "4fd16d71664f42acc3e8ae3109378df67b195dbe6d89e33b5cf5376c34677bc9",
- "patch_size": 480679,
+ "patch_sha256": "abdbe309c2c69e19d5e320925e72e79620be06e9d8bc308992f84c97689d8f9f",
+ "patch_size": 480680,
  "base_profile": "boundless-v1.0.9",
  "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
  "output_sha256": "0b929304373fb99b3b544d35d09c2927bfecc9e150d319ef8f1facfed031fda8",

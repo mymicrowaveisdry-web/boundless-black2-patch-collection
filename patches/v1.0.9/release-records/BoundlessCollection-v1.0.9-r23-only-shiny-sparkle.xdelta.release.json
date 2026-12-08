@@ -1,8 +1,8 @@
 {
  "release_schema": 1,
  "patch": "BoundlessCollection-v1.0.9-r23-only-shiny-sparkle.xdelta",
- "patch_sha256": "50499679edd6fbc37d52cbb74ea3793380b487fb95cf13f24320ddc0796bddd1",
- "patch_size": 697984,
+ "patch_sha256": "f1a7e918ac7f1c45139fcae8eacfcabdefa6d140b9ac7ed320af4cbdc30db05f",
+ "patch_size": 697985,
  "base_profile": "boundless-v1.0.9",
  "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
  "output_sha256": "2eea2dd6f2b9b65fb2148c82cc1b6979073a348a56ffe20e930affd979773265",
