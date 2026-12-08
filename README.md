@@ -16,6 +16,7 @@ Extras for Pokémon Boundless Black 2:
 - DexNav level cap (v1.0.9): DexNav encounters stay at or below one level under the active cap. Applies automatically.
 - Type icons in battle (v1.0.9): an Options row that shows each Pokémon's types beside its HP bar while you choose a move, like Unbound. Icons by Skeli (CFRU).
 - [Modern movesets](MODERN-MOVESETS.md): Gen 9 level-up and egg moves, trainer moves updated to match (v1.0.8 and v1.0.9)
+  - **Temporary, untested stopgap.** The move data comes from Pokémon Showdown. This patch will be retired once the Boundless developer releases their own moveset update.
 
 **ORAS shiny rates:** ORAS keeps Boundless's DexNav roll and adds Omega Ruby/Alpha Sapphire checks: Search Level, Charm, 4% boost, every 5th, 50th, 100th.
 
