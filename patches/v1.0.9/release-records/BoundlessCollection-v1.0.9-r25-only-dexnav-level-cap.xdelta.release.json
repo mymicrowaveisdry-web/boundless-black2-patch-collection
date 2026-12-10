@@ -1,0 +1,21 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.9-r25-only-dexnav-level-cap.xdelta",
+ "patch_sha256": "e65bd3984c69cd64ee2ed0f0453ce775ad5aa19e4fe761e78823e9ce83d1c7db",
+ "patch_size": 495740,
+ "base_profile": "boundless-v1.0.9",
+ "base_sha256": "842e8504399baa7b73114fe6d5653d5235f4564ff76d8c04ce0439b61767cc6b",
+ "output_sha256": "ca7a502ad320569b4a14ae7399aa54a690476dee6deafd4c1dd0951935fea29b",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "dexnav-level-cap"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "dexnav-level-roll",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo"
+ ]
+}
