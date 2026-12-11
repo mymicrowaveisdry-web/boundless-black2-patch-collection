@@ -35,5 +35,6 @@ Use `-all-in-one` for every feature, or one `-only-` patch for a single feature.
 
 ## Credits
 
+- Pokémon Boundless Black 2: magickappy, the creator of the ROM hack these patches are made for.
 - Type icons: Skeli, from the [Complete Fire Red Upgrade](https://github.com/Skeli789/Complete-Fire-Red-Upgrade).
 - Modern movesets data: Pokémon Showdown (MIT).
