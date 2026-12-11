@@ -1,0 +1,29 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.0.10-r26-only-speed.xdelta",
+ "patch_sha256": "e0ca8bf2ccfbd76122045a194980fd087841f09865577f41bf3512ab83e68af0",
+ "patch_size": 782517,
+ "base_profile": "boundless-v1.0.10",
+ "base_sha256": "0461a6c1d68633d9dbe8fc842134d6373cb6221999abfd9881f084dfb1c0d9fc",
+ "output_sha256": "bdc5cb864b7407dcccff5044d4354c877cdcbf1ecf56bd64100a96e8bcc3a5d6",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "speed"
+ ],
+ "patches": [
+  "text-get-current-wait",
+  "text-get-wait",
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "battle-effect-main",
+  "gauge-step",
+  "field-render-phase1",
+  "field-render-phase2",
+  "field-run",
+  "field-run-alt",
+  "options-panel"
+ ]
+}

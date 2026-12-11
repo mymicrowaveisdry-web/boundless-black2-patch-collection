@@ -1,7 +1,7 @@
 # Nuzlocke Challenge
 
 > [!NOTE]
-> The Nuzlocke rules were tested in game on Boundless v1.0.8. They haven't been played through on v1.0.9 yet. This is the patch that may still get active testing.
+> The Nuzlocke rules were tested in game on Boundless v1.0.8. They haven't been played through on v1.0.9 or v1.0.10 yet. This is the patch that may still get active testing.
 
 Start a New Game. After you choose your appearance, the professor asks whether you want to take on the Nuzlocke Challenge. Say NO for a normal game. Your answers are fixed for the whole run.
 
