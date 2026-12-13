@@ -16,7 +16,7 @@ Extras for Pokémon Boundless Black 2:
 - Battle info (v1.0.9 and later): an Options row that shows each Pokémon's types beside its HP bar while you choose a move, like Unbound, marks each move's effectiveness against each foe (x2, x1/2, x0), and shows each ball's catch chance in the battle bag, like Radical Red. Icons by Skeli (CFRU).
 - [Nuzlocke Challenge](NUZLOCKE.md) (v1.0.9 and later): chosen at New Game. Catch only the first Pokémon in each area, fainted Pokémon stay dead (gray panel, Release only), forced nicknames, and optional Dupes, Shiny, gifts/statics/DexNav and Set style rules. Off unless you say YES at New Game.
 
-**Retired in r27:** [Modern movesets](MODERN-MOVESETS.md) and replacing HMs through the Move Relearner. Boundless v1.1.0 has its own moveset update and its Move Relearner can replace HMs. Their patches for v1.0.8 to v1.0.10 are only in [the archive](archive/).
+**Retired in r27:** [Modern movesets](archive/MODERN-MOVESETS.md) and replacing HMs through the Move Relearner. Boundless v1.1.0 has its own moveset update and its Move Relearner can replace HMs. Their patches for v1.0.8 to v1.0.10 are only in [the archive](archive/).
 
 **ORAS shiny rates:** ORAS keeps Boundless's DexNav roll and adds Omega Ruby/Alpha Sapphire checks: Search Level, Charm, 4% boost, every 5th, 50th, 100th.
 

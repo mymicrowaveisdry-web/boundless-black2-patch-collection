@@ -1,7 +1,7 @@
 # Modern movesets
 
 > [!NOTE]
-> Retired in r27. Boundless v1.1.0 has its own moveset update, so there is no Modern movesets patch for v1.1.0. The patches for v1.0.8 to v1.0.10 stay in [the archive](archive/).
+> Retired in r27. Boundless v1.1.0 has its own moveset update, so there is no Modern movesets patch for v1.1.0. The patches for [v1.0.8](v1.0.8/), [v1.0.9](v1.0.9/) and [v1.0.10](v1.0.10/) stay in the archive.
 
 > [!WARNING]
 > This was a temporary stopgap, not an official update. The move data comes from Pokémon Showdown and hasn't been tested in game.
@@ -12,4 +12,4 @@
 - Your Pokémon keep their moves; the Move Relearner shows the new lists.
 - Data: Pokémon Showdown (MIT).
 
-[Back to the README](README.md)
+[Back to the README](../README.md)

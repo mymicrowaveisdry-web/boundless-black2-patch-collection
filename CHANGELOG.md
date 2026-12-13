@@ -13,7 +13,7 @@ Every published release of the Boundless Black 2 Extra Collection, newest first.
 - **r19 (v1.0.9):** Support for Boundless v1.0.9 with the r18 features.
 - **r18 (v1.0.8):** New Level Cap row (default ON). ON keeps Boundless's badge level cap. OFF lets Pokémon gain EXP past it and makes Rare Candy work again. Obedience still follows the badges.
 - **r17 (v1.0.8):** With Shiny Odds on, pressing R during a DexNav search shows the odds beside the Pokémon's name.
-- **r16 (v1.0.8):** New [Modern movesets](MODERN-MOVESETS.md) patch: Gen 9 level-up and egg moves, trainer moves updated to match. Data from Pokémon Showdown.
+- **r16 (v1.0.8):** New [Modern movesets](archive/MODERN-MOVESETS.md) patch: Gen 9 level-up and egg moves, trainer moves updated to match. Data from Pokémon Showdown.
 - **r15 (v1.0.8):** New shiny hunting patch: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds.
 - **r14 (v1.0.6, v1.0.8):** New: ask before running from a wild shiny. First release for Boundless v1.0.8.
 - **r13 (v1.0.6):** New DexNav Shiny row (DEFAULT or ORAS bonuses) and replacing HMs through the Move Relearner. r10 to r12 were not published.
