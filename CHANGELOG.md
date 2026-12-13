@@ -1,0 +1,28 @@
+# Changelog
+
+Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
+
+- **r27 (v1.1.0):** Support for Boundless v1.1.0. Modern movesets and HM replacement through the Move Relearner are retired: Boundless v1.1.0 has its own moveset update and its Move Relearner can replace HMs. Their patches for v1.0.8 to v1.0.10 stay in [the archive](archive/). Otherwise the same features as r26. The v1.0.10 patches are now in [the archive](archive/v1.0.10/).
+- **r26 (v1.0.10):** Support for Boundless v1.0.10. Same features as r25. The v1.0.9 patches are now in [the archive](archive/v1.0.9/).
+- **r25 (v1.0.9):** New [Nuzlocke Challenge](NUZLOCKE.md), as its own `-only-nuzlocke` patch and in `-all-in-one`. It stays off unless you choose it at New Game. Otherwise the same features as r24.
+- **r24 (v1.0.9):** Teaching a move from the Party menu Move Relearner to a Pokémon that already knows four moves froze the game on a black screen after "Delete an existing move...?" YES. Fixed in every v1.0.9 package (r19 to r23 were affected). Same features as r23.
+- **r23 (v1.0.9):** Battle info shows each ball's catch chance on its button in the battle bag's Poké Balls page, from the game's own capture check. Nothing is shown in trainer battles or when a ball can't be thrown. A rebuild moved the percentage inside the ball buttons.
+- **r22 (v1.0.9):** The Type Icons row is renamed Battle Info. While you choose a move, each damaging move gets a badge with its effectiveness against each foe (x4 or x2 green, x1/2 or x1/4 dark red, x0 gray).
+- **r21 (v1.0.9):** New Type Icons row (default OFF): each battler's types beside its HP box while you choose an action, move or target, like Pokémon Unbound. Icons by Skeli (CFRU).
+- **r20 (v1.0.9):** New DexNav level cap: DexNav encounters stay at least one level below the active level cap. Applies automatically.
+- **r19 (v1.0.9):** Support for Boundless v1.0.9 with the r18 features.
+- **r18 (v1.0.8):** New Level Cap row (default ON). ON keeps Boundless's badge level cap. OFF lets Pokémon gain EXP past it and makes Rare Candy work again. Obedience still follows the badges.
+- **r17 (v1.0.8):** With Shiny Odds on, pressing R during a DexNav search shows the odds beside the Pokémon's name.
+- **r16 (v1.0.8):** New [Modern movesets](MODERN-MOVESETS.md) patch: Gen 9 level-up and egg moves, trainer moves updated to match. Data from Pokémon Showdown.
+- **r15 (v1.0.8):** New shiny hunting patch: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds.
+- **r14 (v1.0.6, v1.0.8):** New: ask before running from a wild shiny. First release for Boundless v1.0.8.
+- **r13 (v1.0.6):** New DexNav Shiny row (DEFAULT or ORAS bonuses) and replacing HMs through the Move Relearner. r10 to r12 were not published.
+- **r09 (v1.0.4, v1.0.6):** DexNav touchscreen support and Shiny Charm odds. First release for Boundless v1.0.6, with an all-in-one patch and one patch per feature.
+- **r08 (v1.0.4):** The Shiny Sparkle also shows on natural shaking grass and dust clouds.
+- **r07 (v1.0.4):** New Shiny Sparkle: DexNav grass sparkles when its Pokémon is shiny.
+- **r06 (v1.0.1, v1.0.4):** Speed Level 2X/3X/5X for the overworld and battle animations. First release for Boundless v1.0.4.
+- **r05 (v1.0.1):** Faster battle animations.
+- **r04 (v1.0.1):** Faster overworld.
+- **r03 (v1.0.1):** Fixed the Enhanced Speed row's bar in Options.
+- **r02 (v1.0.1):** The speed settings moved into the Options menu as their own rows.
+- **r01 (v1.0.1):** First release: instant text, instant HP and EXP bars, with an on/off switch.

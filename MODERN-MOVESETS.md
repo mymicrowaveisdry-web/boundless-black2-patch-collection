@@ -1,7 +1,10 @@
 # Modern movesets
 
+> [!NOTE]
+> Retired in r27. Boundless v1.1.0 has its own moveset update, so there is no Modern movesets patch for v1.1.0. The patches for v1.0.8 to v1.0.10 stay in [the archive](archive/).
+
 > [!WARNING]
-> This is a temporary stopgap, not an official update. The move data comes from Pokémon Showdown and hasn't been tested in game. The patch will be retired once the Boundless developer releases their own moveset update.
+> This was a temporary stopgap, not an official update. The move data comes from Pokémon Showdown and hasn't been tested in game.
 
 - Level-up and egg moves follow the newest games (Gen 9, else the newest game the Pokémon was in).
 - Moves Boundless lacks are skipped; lists keep the game's 25-move limit.
