@@ -10,6 +10,7 @@ Extras for Pokémon Boundless Black 2:
 - DexNav touchscreen support
 - DexNav Shiny option: DEFAULT or ORAS odds
 - Ask before running from a wild shiny
+- Static re-roll (v1.1.0 and later): running from a static encounter asks "Meet the Pokémon again?". YES starts it again with a new shiny roll, no soft reset needed.
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8 and later)
 - Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8 and later)
 - DexNav level cap (v1.0.9 and later): DexNav encounters stay at or below one level under the active cap. Applies automatically.
@@ -22,15 +23,15 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r27. See the [package list and base hash](patches/v1.1.0/PACKAGES-r27.md).
+**Current:** Boundless v1.1.0, r28. See the [package list and base hash](patches/v1.1.0/PACKAGES-r28.md).
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r28:** New static re-roll, as its own `-only-static-reroll` patch and in `-all-in-one`. Running from a static encounter (legendaries and other one-time Pokémon) asks "Meet the Pokémon again?". Yes starts the same encounter again with a new shiny roll, so you don't have to soft reset. No runs away as before. Otherwise the same features as r27.
 - **r27:** Support for Boundless v1.1.0. Modern movesets and HM replacement through the Move Relearner are retired: Boundless v1.1.0 has its own moveset update and its Move Relearner can replace HMs. Their patches for v1.0.8 to v1.0.10 stay in [the archive](archive/). Otherwise the same features as r26. The v1.0.10 patches are now in [the archive](archive/v1.0.10/).
 - **r26:** Support for Boundless v1.0.10. Same features as r25. The v1.0.9 patches are now in [the archive](archive/v1.0.9/).
-- **r25:** New [Nuzlocke Challenge](NUZLOCKE.md), as its own `-only-nuzlocke` patch and in `-all-in-one`. It stays off unless you choose it at New Game. Otherwise the same features as r24.
 
 See the [full changelog](CHANGELOG.md) for every release.
 

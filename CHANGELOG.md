@@ -2,6 +2,7 @@
 
 Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
 
+- **r28 (v1.1.0):** New static re-roll, as its own `-only-static-reroll` patch and in `-all-in-one`. Running from a static encounter (legendaries and other one-time Pokémon) asks "Meet the Pokémon again?". Yes starts the same encounter again with a new shiny roll, so you don't have to soft reset. No runs away as before. Otherwise the same features as r27.
 - **r27 (v1.1.0):** Support for Boundless v1.1.0. Modern movesets and HM replacement through the Move Relearner are retired: Boundless v1.1.0 has its own moveset update and its Move Relearner can replace HMs. Their patches for v1.0.8 to v1.0.10 stay in [the archive](archive/). Otherwise the same features as r26. The v1.0.10 patches are now in [the archive](archive/v1.0.10/).
 - **r26 (v1.0.10):** Support for Boundless v1.0.10. Same features as r25. The v1.0.9 patches are now in [the archive](archive/v1.0.9/).
 - **r25 (v1.0.9):** New [Nuzlocke Challenge](NUZLOCKE.md), as its own `-only-nuzlocke` patch and in `-all-in-one`. It stays off unless you choose it at New Game. Otherwise the same features as r24.
