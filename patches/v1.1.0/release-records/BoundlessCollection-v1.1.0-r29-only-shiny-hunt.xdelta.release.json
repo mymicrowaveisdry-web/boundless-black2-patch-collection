@@ -1,0 +1,31 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.0-r29-only-shiny-hunt.xdelta",
+ "patch_sha256": "f3f63a7e337cbfb5058fa1921d91dd82e172d878f1d0e233949a8825049ae19d",
+ "patch_size": 727621,
+ "base_profile": "boundless-v1.1.0",
+ "base_sha256": "de9de7d5d0bb6acd1e6fd7275b88ee84957cb1e9b2f87acb7f5b4c5813864949",
+ "output_sha256": "a0ea9ac61bcf0a6ea3c5ae25b680d84c35028953994a4fc309644ebb07469c95",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "shiny",
+  "shiny-hunt"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "dexnav-search",
+  "phenomenon-update",
+  "dexnav-genwilds",
+  "field-run",
+  "field-run-alt",
+  "field-unload",
+  "field-unload-alt",
+  "options-panel",
+  "dexnav-menu-odds-line",
+  "dexnav-search-panel-odds-line"
+ ]
+}
