@@ -1,0 +1,26 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.0-r29.1-only-type-icons.xdelta",
+ "patch_sha256": "e524d782f6c8c9fc8206cb85a92bb128e7ed44eb6a95209d64dd221808837e75",
+ "patch_size": 742795,
+ "base_profile": "boundless-v1.1.0",
+ "base_sha256": "de9de7d5d0bb6acd1e6fd7275b88ee84957cb1e9b2f87acb7f5b4c5813864949",
+ "output_sha256": "45e4807039706ef0a515588ffe1fd89910d06c735ae94572367a60a2c7e71a04",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "type-icons"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "type-icons-gauge-delete",
+  "type-icons-gauge-update",
+  "type-icons-move-tiles",
+  "type-icons-command-select",
+  "type-icons-bag-slot-count",
+  "options-panel"
+ ]
+}
