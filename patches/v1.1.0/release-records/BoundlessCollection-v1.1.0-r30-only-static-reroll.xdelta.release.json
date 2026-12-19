@@ -1,0 +1,24 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.0-r30-only-static-reroll.xdelta",
+ "patch_sha256": "9eedd4c2613e00c29ff8191d1a710af1f478b0908b8c0a42cf699f459e0a204e",
+ "patch_size": 881674,
+ "base_profile": "boundless-v1.1.0",
+ "base_sha256": "de9de7d5d0bb6acd1e6fd7275b88ee84957cb1e9b2f87acb7f5b4c5813864949",
+ "output_sha256": "81dad7f3ba465e15b22bab432bbf107235748c913e41ee39feaa90d828cf41f0",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "static-reroll"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "shiny-escape-confirmation",
+  "static-reroll-answer",
+  "static-reroll-create",
+  "static-reroll-create-ex"
+ ]
+}

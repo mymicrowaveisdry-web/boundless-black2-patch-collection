@@ -10,8 +10,10 @@ Extras for Pokémon Boundless Black 2:
 - DexNav touchscreen support
 - DexNav Shiny option: DEFAULT or ORAS odds
 - Ask before running from a wild shiny
-- Static re-roll (v1.1.0 and later): running from a static encounter asks "Meet the Pokémon again?". YES returns to the field and A starts it again with a new shiny roll, no soft reset needed.
+- Static re-roll (v1.1.0 and later): running from a static encounter asks "Meet the Pokémon again?". YES returns to the field and A starts it again with a new shiny roll, no soft reset needed. Until you press A you cannot walk or use the menu; only the C-Gear counter works. To leave, press A, run again and answer NO.
 - C-Gear counter (v1.1.0 and later): while the C-Gear is off, tap the middle of its screen to add 1 or the +10 button to add 10 (up to 9999), and the battery circle to reset. Kept until you turn the game off, never saved.
+- Fly to landmarks (v1.1.0 and later): 15 places outside cities, such as Floccesy Ranch and Giant Chasm, can be chosen on the Fly map once you've visited their outer area. Places visited before the patch need one new visit.
+- Poké Ball changer (v1.1.0 and later): Mom in Aspertia City can move a party Pokémon to another Poké Ball from your Bag. Each change uses up the new ball, and you don't get the old one back.
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8 and later)
 - Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8 and later)
 - DexNav level cap (v1.0.9 and later): DexNav encounters stay at or below one level under the active cap. Applies automatically.
@@ -24,15 +26,13 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r29.1. See the [package list and base hash](patches/v1.1.0/PACKAGES-r29.1.md).
+**Current:** Boundless v1.1.0, r30. See the [package list and base hash](patches/v1.1.0/PACKAGES-r30.md).
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
-- **r29.1:** The C-Gear counter is twice as big and has a +10 button under it. Tap the button to add 10 or elsewhere in the middle to add 1. The battery circle still resets it.
-- **r29:** New C-Gear counter (`-only-cgear-counter` or `-all-in-one`). Tap the middle to count, tap the battery circle to reset. Never saved. The static re-roll now waits for A before the next battle.
-- **r28:** New static re-roll (`-only-static-reroll` or `-all-in-one`). Running from a static encounter asks "Meet the Pokémon again?". Yes starts it again with a new shiny roll, no soft reset. No runs away.
+- **r30:** Fly to 15 landmarks you've visited (`-only-fly-landmarks`). Mom can change a Pokémon's Poké Ball (`-only-ball-changer`). Memory update: more room for features, built into every patch, not a separate one.
 
 See the [full changelog](CHANGELOG.md) for every release.
 
