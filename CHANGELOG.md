@@ -2,6 +2,10 @@
 
 Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
 
+- **r30.1 (v1.1.0):** Fixes for r30, whose patches this replaces. Same features; please update if you use r30.
+  - **Floor tiles at 3X and 5X** (`-only-speed` and `-all-in-one`): r30 skipped some tiles you stepped on while the overworld ran at 3X or 5X, so floor switches, story scenes and other step events could fail to start, anywhere in the game. They all work again.
+  - **Opelucid Gym at 3X and 5X** (`-only-speed` and `-all-in-one`): the dragon statue moved faster than the player, who ended up off its head. They now move together. Scripted scenes in this gym run at 2X. If the statue looks out of place, leave the gym and come back.
+  - **Shiny odds with Shiny Sparkle on** (`-only-shiny-sparkle`, `-only-shiny-hunt` and `-all-in-one`): in r30, shaking grass, dust clouds and DexNav searches whose own shiny roll missed had about half the normal shiny chance. They have the normal chance again (about 1 in 512 per roll). Other encounters and the static re-roll were not affected.
 - **r30 (v1.1.0):** Two new features and a memory update. Otherwise the same features as r29.1, whose patches this replaces.
   - **Fly to landmarks** (`-only-fly-landmarks` and `-all-in-one`): 15 places outside cities can be chosen on the Fly map once you have visited them: Floccesy Ranch, Virbank Complex, Pinwheel Forest, Lostlorn Forest, Desert Resort, Dreamyard, Chargestone Cave, Twist Mountain, Dragonspiral Tower, Moor of Icirrus, Reversal Mountain, Giant Chasm, Abundant Shrine, Anville Town and P2 Laboratory. Only the outer area counts as a visit, and places you visited before this patch must be visited once more.
   - **Poké Ball changer** (`-only-ball-changer` and `-all-in-one`): after her usual lines, Mom in Aspertia City offers to move a party Pokémon to another Poké Ball from your Bag. Each change uses up the new ball, and you don't get the old one back. Eggs can't be changed.

@@ -26,12 +26,13 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r30. See the [package list and base hash](patches/v1.1.0/PACKAGES-r30.md).
+**Current:** Boundless v1.1.0, r30.1. See the [package list and base hash](patches/v1.1.0/PACKAGES-r30.1.md).
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r30.1:** Fixes r30. At 3X and 5X, floor tiles work again and you stay on the Opelucid Gym dragon. With Shiny Sparkle on, shaking grass, dust and DexNav have normal shiny odds again (r30 had about half).
 - **r30:** Fly to 15 landmarks you've visited (`-only-fly-landmarks`). Mom can change a Pokémon's Poké Ball (`-only-ball-changer`). Memory update: more room for features, built into every patch, not a separate one.
 
 See the [full changelog](CHANGELOG.md) for every release.
