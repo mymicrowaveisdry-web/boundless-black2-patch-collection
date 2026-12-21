@@ -14,6 +14,8 @@ Extras for Pokémon Boundless Black 2:
 - C-Gear counter (v1.1.0 and later): while the C-Gear is off, tap the middle of its screen to add 1 or the +10 button to add 10 (up to 9999), and the battery circle to reset. Kept until you turn the game off, never saved.
 - Fly to landmarks (v1.1.0 and later): 15 places outside cities, such as Floccesy Ranch and Giant Chasm, can be chosen on the Fly map once you've visited their outer area. Places visited before the patch need one new visit.
 - Poké Ball changer (v1.1.0 and later): Mom in Aspertia City can move a party Pokémon to another Poké Ball from your Bag. Each change uses up the new ball, and you don't get the old one back.
+- Organize Boxes (v1.1.0 and later): the PC menu becomes Organize Boxes, Battle Box and No thanks. Your party shows beside the box, so you move Pokémon in one place. SELECT switches to groups, held items and the Pokémon menu. B leaves the PC.
+- Faster saving (v1.1.0 and later): only the save data that changed is written, so saving takes about a third less time. Saves stay compatible.
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8 and later)
 - Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8 and later)
 - DexNav level cap (v1.0.9 and later): DexNav encounters stay at or below one level under the active cap. Applies automatically.
@@ -26,12 +28,13 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r30.1. See the [package list and base hash](patches/v1.1.0/PACKAGES-r30.1.md).
+**Current:** Boundless v1.1.0, r31. See the [package list and base hash](patches/v1.1.0/PACKAGES-r31.md).
 
 Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r31:** New Organize Boxes: one PC entry with your party beside the box (`-only-organize-boxes`). Faster saving: about a third less time (`-only-fast-save`). Saves stay compatible.
 - **r30.1:** Fixes r30. At 3X and 5X, floor tiles work again and you stay on the Opelucid Gym dragon. With Shiny Sparkle on, shaking grass, dust and DexNav have normal shiny odds again (r30 had about half).
 - **r30:** Fly to 15 landmarks you've visited (`-only-fly-landmarks`). Mom can change a Pokémon's Poké Ball (`-only-ball-changer`). Memory update: more room for features, built into every patch, not a separate one.
 

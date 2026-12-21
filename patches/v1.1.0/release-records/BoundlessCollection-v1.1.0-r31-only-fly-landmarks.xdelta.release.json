@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.0-r31-only-fly-landmarks.xdelta",
+ "patch_sha256": "32f96993fd7d110943673cd53a16e830c49d5f6740ac94a40e1cd0e006befea1",
+ "patch_size": 718763,
+ "base_profile": "boundless-v1.1.0",
+ "base_sha256": "de9de7d5d0bb6acd1e6fd7275b88ee84957cb1e9b2f87acb7f5b4c5813864949",
+ "output_sha256": "a38811df353af68fac1270f5116ab05561e36faeb3e9c67dc044bdb8f51ddc38",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "fly-landmarks"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "fly-field-load",
+  "fly-zone-swap"
+ ]
+}

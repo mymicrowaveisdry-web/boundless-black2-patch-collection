@@ -2,6 +2,9 @@
 
 Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
 
+- **r31 (v1.1.0):** Two new features. Otherwise the same features as r30.1, whose patches this replaces.
+  - **Organize Boxes** (`-only-organize-boxes` and `-all-in-one`): the PC menu becomes Organize Boxes, Battle Box and No thanks. Organize Boxes opens the boxes with your party beside them and picks a Pokémon up with one press, so you can move Pokémon between boxes and party in one place. SELECT switches to moving groups, then held items, then the Pokémon menu (Summary, Marking, Release). B leaves the PC at once. Moving items is part of Organize Boxes, so it is no longer a separate PC entry.
+  - **Faster saving** (`-only-fast-save` and `-all-in-one`): Boundless rewrote all of its extra save data on every save. Now only the parts that changed are written, and the save is checked in one go. Saving takes about a third less time (12.7 to 8.5 seconds in an emulator). A save right after many box changes still takes longer. The saved data is the same as before, so saves still load without this patch.
 - **r30.1 (v1.1.0):** Fixes for r30, whose patches this replaces. Same features; please update if you use r30.
   - **Floor tiles at 3X and 5X** (`-only-speed` and `-all-in-one`): r30 skipped some tiles you stepped on while the overworld ran at 3X or 5X, so floor switches, story scenes and other step events could fail to start, anywhere in the game. They all work again.
   - **Opelucid Gym at 3X and 5X** (`-only-speed` and `-all-in-one`): the dragon statue moved faster than the player, who ended up off its head. They now move together. Scripted scenes in this gym run at 2X. If the statue looks out of place, leave the gym and come back.
