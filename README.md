@@ -16,6 +16,7 @@ Extras for Pokémon Boundless Black 2:
 - Poké Ball changer (v1.1.0 and later): Mom in Aspertia City can move a party Pokémon to another Poké Ball from your Bag. Each change uses up the new ball, and you don't get the old one back.
 - Organize Boxes (v1.1.0 and later): the PC menu becomes Organize Boxes, Battle Box and No thanks. Your party shows beside the box, so you move Pokémon in one place. SELECT switches to groups, held items and the Pokémon menu. B leaves the PC.
 - Faster saving (v1.1.0 and later): only the save data that changed is written, so saving takes about a third less time. Saves stay compatible.
+- Battle music by Teezgo (v1.1.0 and later, only in `-all-in-one-ost-music`): legendary Pokémon, rivals, Gym Leaders and PWT opponents get battle music from their own games. This is [Teezgo's original OST Patch](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/) combined with `-all-in-one`. **For proper stability, use Teezgo's original.** Use one or the other: the original needs an unpatched Boundless ROM. The combined patch has only been checked up to the main menu.
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8 and later)
 - Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8 and later)
 - DexNav level cap (v1.0.9 and later): DexNav encounters stay at or below one level under the active cap. Applies automatically.
@@ -28,20 +29,21 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r31. See the [package list and base hash](patches/v1.1.0/PACKAGES-r31.md).
+**Current:** Boundless v1.1.0, r32. See the [package list and base hash](patches/v1.1.0/PACKAGES-r32.md).
 
-Use `-all-in-one` for every feature, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
+Use `-all-in-one` for every feature except the battle music, `-all-in-one-ost-music` to include it, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r32:** New `-all-in-one-ost-music`: `-all-in-one` plus battle music by [Teezgo](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/). For proper stability, use Teezgo's original. Other patches are unchanged.
 - **r31:** New Organize Boxes: one PC entry with your party beside the box (`-only-organize-boxes`). Faster saving: about a third less time (`-only-fast-save`). Saves stay compatible.
 - **r30.1:** Fixes r30. At 3X and 5X, floor tiles work again and you stay on the Opelucid Gym dragon. With Shiny Sparkle on, shaking grass, dust and DexNav have normal shiny odds again (r30 had about half).
-- **r30:** Fly to 15 landmarks you've visited (`-only-fly-landmarks`). Mom can change a Pokémon's Poké Ball (`-only-ball-changer`). Memory update: more room for features, built into every patch, not a separate one.
 
 See the [full changelog](CHANGELOG.md) for every release.
 
 ## Credits
 
 - Pokémon Boundless Black 2: magickappy, the creator of the ROM hack these patches are made for.
+- Battle music: Teezgo, who made the original [Boundless Black 2 OST Patch](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/) ([GitHub](https://github.com/Teezgo/Boundless-Black-2-OST-Patch-Trainers-Legendary)).
 - Type icons: Skeli, from the [Complete Fire Red Upgrade](https://github.com/Skeli789/Complete-Fire-Red-Upgrade).
 - Modern movesets data (archived patches): Pokémon Showdown (MIT).
