@@ -2,6 +2,9 @@
 
 Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
 
+- **r34 (v1.1.0):** A fix for the battle transitions. The other sixteen patches give the same ROMs as r33, whose files this replaces.
+  - **Morty's VS banner** (`-only-battle-transitions` and `-all-in-one`): in his dark gym the banner was black, without its colours and portraits. The gym's darkness was drawn over it. The banner now shows normally and the gym stays dark.
+  - Checked in an emulator (melonDS): Morty's banner at 1X, 2X, 3X and 5X, his gym after the battle, three other Gym Leader banners and the Azelf transition. With r33, 79 story battles and 18 PWT opponents started with the right transition, apart from Morty. Not checked: the music by ear, DraStic and real hardware.
 - **r33 (v1.1.0):** New battle transitions and a fix for the speed feature. The other features are the same as r32, whose files this replaces. The all-in-one is now simply called `-all-in-one`; it still includes the battle music.
   - **Battle transitions** (`-only-battle-transitions` and `-all-in-one`): [Teezgo's Transitions Patch](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/) V38 (30 December 2026), included with permission. Legendary and mythical Pokémon and Ultra Beasts get their own animation before the battle. Rivals, Gym Leaders, Champions, other important trainers and villain teams get a VS banner or team animation, in the story and at the PWT. The transitions are Teezgo's work. One change was made here: the pictures of Kyogre, Groudon, Giratina, Ho-Oh and Lugia take less texture memory, because they were garbled on some maps.
   - **VS banners at 2X, 3X and 5X** (`-only-speed` and `-all-in-one`): with the overworld sped up, Gym Leaders and other trainers with a VS banner had a black background instead of the map. This was already so in older releases.

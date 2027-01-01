@@ -30,15 +30,15 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r33. See the [package list and base hash](patches/v1.1.0/PACKAGES-r33.md).
+**Current:** Boundless v1.1.0, r34. See the [package list and base hash](patches/v1.1.0/PACKAGES-r34.md).
 
 Use `-all-in-one` for every feature, including the battle music and transitions, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r34:** Fixes Morty's black VS banner in his dark gym (`-only-battle-transitions` and `-all-in-one`). The other patches are unchanged.
 - **r33:** New battle transitions by [Teezgo](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/) for legendaries and key trainers (`-only-battle-transitions`). Fixes black VS backgrounds at 2X to 5X (`-only-speed`).
 - **r32:** The all-in-one patch (`-all-in-one-ost-music`) now includes battle music by [Teezgo](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/). For proper stability, use Teezgo's original. Other patches are unchanged.
-- **r31:** New Organize Boxes: one PC entry with your party beside the box (`-only-organize-boxes`). Faster saving: about a third less time (`-only-fast-save`). Saves stay compatible.
 
 See the [full changelog](CHANGELOG.md) for every release.
 
