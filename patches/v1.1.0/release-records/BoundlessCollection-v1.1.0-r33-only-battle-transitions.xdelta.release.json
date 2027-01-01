@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.0-r33-only-battle-transitions.xdelta",
+ "patch_sha256": "2b436d8df152657c0e561024abebc016cf4673428eb77c0b591fad23bbdc31a5",
+ "patch_size": 5760184,
+ "base_profile": "boundless-v1.1.0",
+ "base_sha256": "de9de7d5d0bb6acd1e6fd7275b88ee84957cb1e9b2f87acb7f5b4c5813864949",
+ "output_sha256": "6aede43eddcd2688461de870233a9ed94d7638cdd0621e094fee7cf0253973f3",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "battle-transitions"
+ ],
+ "patches": [],
+ "battle_transitions": {
+  "author": "Teezgo",
+  "version": "V38",
+  "source": "https://github.com/Teezgo/Boundless-Black-2-Transitions-Patch",
+  "commit": "f5a3222d865545edff892145db601c8f5d1dad52",
+  "changes": "textures of five animations repacked to fit the texture memory (Kyogre, Groudon, Giratina, Ho-Oh, Lugia)"
+ }
+}
