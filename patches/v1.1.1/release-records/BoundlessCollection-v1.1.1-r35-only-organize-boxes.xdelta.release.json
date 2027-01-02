@@ -1,0 +1,25 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.1-r35-only-organize-boxes.xdelta",
+ "patch_sha256": "1a6c3e6a9373bf0546523998ecd4d0db5fcfe34392ee9622d65c6cc6b71ffa5e",
+ "patch_size": 576055,
+ "base_profile": "boundless-v1.1.1",
+ "base_sha256": "b6fc6b8919c280e16e68a9ad6d8244716f3c1dcd55ff1df4e58cc62b0ced191d",
+ "output_sha256": "34595b6530c13534efbe2016b260aee8702fd636e9722673e2ed21aca4eef49e",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "organize-boxes"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "organize-boxes-back",
+  "organize-boxes-start",
+  "organize-boxes-single",
+  "organize-boxes-range",
+  "organize-boxes-items-end"
+ ]
+}

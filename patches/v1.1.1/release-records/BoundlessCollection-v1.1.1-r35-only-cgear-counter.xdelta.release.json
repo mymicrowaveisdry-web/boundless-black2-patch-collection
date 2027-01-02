@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.1-r35-only-cgear-counter.xdelta",
+ "patch_sha256": "3b4f4a782a3b13c52819a61abac3fa80a0bd3b251d63ea322ba03a962897352c",
+ "patch_size": 525243,
+ "base_profile": "boundless-v1.1.1",
+ "base_sha256": "b6fc6b8919c280e16e68a9ad6d8244716f3c1dcd55ff1df4e58cc62b0ced191d",
+ "output_sha256": "d55b206f16be1b6ecb709ec8796b9e901002f2a18ef78425ea0aa83015f591f4",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "cgear-counter"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "cgear-counter-actors",
+  "cgear-counter-touch"
+ ]
+}

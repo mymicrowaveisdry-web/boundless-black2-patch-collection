@@ -16,7 +16,7 @@ Extras for Pokémon Boundless Black 2:
 - Poké Ball changer (v1.1.0 and later): Mom in Aspertia City can move a party Pokémon to another Poké Ball from your Bag. Each change uses up the new ball, and you don't get the old one back.
 - Organize Boxes (v1.1.0 and later): the PC menu becomes Organize Boxes, Battle Box and No thanks. Your party shows beside the box, so you move Pokémon in one place. SELECT switches to groups, held items and the Pokémon menu. B leaves the PC.
 - Faster saving (v1.1.0 and later): only the save data that changed is written, so saving takes about a third less time. Saves stay compatible.
-- Battle music by Teezgo (v1.1.0 and later, in the all-in-one patch): legendary Pokémon, rivals, Gym Leaders and PWT opponents get battle music from their own games. This is [Teezgo's original OST Patch](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/) combined with every feature above and below. **For proper stability, use Teezgo's original.** Use one or the other: the original needs an unpatched Boundless ROM. The combined patch has only been checked in a few battles in an emulator.
+- Battle music by Teezgo (v1.1.0 and later, in the all-in-one patch): legendary Pokémon, rivals, Gym Leaders and PWT opponents get battle music from their own games. This is [Teezgo's original OST Patch](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/) combined with every feature above and below. **For proper stability, use Teezgo's original.** Use one or the other: the original needs an unpatched Boundless ROM. On v1.1.1 the combined patch has only been checked up to the title menu in an emulator.
 - Battle transitions by Teezgo (v1.1.0 and later): legendary Pokémon, Ultra Beasts, rivals, Gym Leaders, Champions and villain teams get their own animation before the battle, also at the PWT. This is [Teezgo's original Transitions Patch](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/) V38. Teezgo's page always has the newest version, but it may refuse a ROM that already has these patches.
 - Shiny hunting: a sound when a shiny spot sparkles, and an optional DexNav line with the chain and shiny odds, also on the R search panel (v1.0.8 and later)
 - Level cap toggle in Options: ON keeps Boundless's badge cap, OFF removes it (v1.0.8 and later)
@@ -30,15 +30,15 @@ Extras for Pokémon Boundless Black 2:
 
 **v1.0.8 and later shiny odds:** Boundless rerolls wild Pokémon up to 16 times for a shiny, so wild shinies are more common than in v1.0.6. Shiny Sparkle uses the same roll.
 
-**Current:** Boundless v1.1.0, r34. See the [package list and base hash](patches/v1.1.0/PACKAGES-r34.md).
+**Current:** Boundless v1.1.1, r35. See the [package list and base hash](patches/v1.1.1/PACKAGES-r35.md).
 
 Use `-all-in-one` for every feature, including the battle music and transitions, or one `-only-` patch for a single feature. Apply it with xdelta to the exact Boundless ROM in `BASE_SHA256`. Back up your save first. Older versions are in [the archive](archive/).
 
 ## Changes
 
+- **r35:** Support for Boundless v1.1.1 with the same features as r34. The Options screen also shows Boundless's new EXP. ALL setting. The v1.1.0 patches are now in [the archive](archive/v1.1.0/).
 - **r34:** Fixes Morty's black VS banner in his dark gym (`-only-battle-transitions` and `-all-in-one`). The other patches are unchanged.
 - **r33:** New battle transitions by [Teezgo](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/) for legendaries and key trainers (`-only-battle-transitions`). Fixes black VS backgrounds at 2X to 5X (`-only-speed`).
-- **r32:** The all-in-one patch (`-all-in-one-ost-music`) now includes battle music by [Teezgo](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/). For proper stability, use Teezgo's original. Other patches are unchanged.
 
 See the [full changelog](CHANGELOG.md) for every release.
 

@@ -1,0 +1,27 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.1-r35-only-fast-save.xdelta",
+ "patch_sha256": "a5b6ce8870733513675ecf50eb2541932df02ebc76696b583b8c87278ea64158",
+ "patch_size": 502148,
+ "base_profile": "boundless-v1.1.1",
+ "base_sha256": "b6fc6b8919c280e16e68a9ad6d8244716f3c1dcd55ff1df4e58cc62b0ced191d",
+ "output_sha256": "9332611ccaf6c1d710dc867eadb75f76072405c25351d375f8d4e3183ed3e979",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "fast-save"
+ ],
+ "patches": [
+  "fast-save-compare-budget",
+  "arena-lo",
+  "heap1-size",
+  "fast-save-extension",
+  "fast-save-extension-loop",
+  "fast-save-header-sv",
+  "fast-save-header-sv-2",
+  "fast-save-area",
+  "fast-save-area-loop",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo"
+ ]
+}

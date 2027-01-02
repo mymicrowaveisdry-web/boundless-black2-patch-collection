@@ -1,0 +1,21 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.1-r35-only-shiny-escape.xdelta",
+ "patch_sha256": "07dfe168e02de80bebe39c8baf83b543aae68745291dd1c62c65e2ace529c402",
+ "patch_size": 664724,
+ "base_profile": "boundless-v1.1.1",
+ "base_sha256": "b6fc6b8919c280e16e68a9ad6d8244716f3c1dcd55ff1df4e58cc62b0ced191d",
+ "output_sha256": "d03ff9bb88b34b191d4d121c608e06dec5b76bf54a9c63fcc09567e28b0ac78e",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "shiny-escape"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "shiny-escape-confirmation"
+ ]
+}

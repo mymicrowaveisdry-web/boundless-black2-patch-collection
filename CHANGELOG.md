@@ -2,6 +2,11 @@
 
 Every published release of the Boundless Black 2 Extra Collection, newest first. Each release lists the Boundless version its patches apply to. Older versions are in [the archive](archive/).
 
+- **r35 (v1.1.1):** Support for Boundless v1.1.1 with the same features as r34. The v1.1.0 patches are now in [the archive](archive/v1.1.0/).
+  - **Options:** patches with their own Options rows also show Boundless's new EXP. ALL setting.
+  - **Battle music** (`-all-in-one`): [Teezgo's OST Patch](https://teezgo.github.io/Boundless-Black-2-OST-Patch-Trainers-Legendary/) (28 December 2026) was adapted to v1.1.1 here. Teezgo's themes play for the trainers and Pokémon they were made for. Everyone else keeps the new battle themes of Boundless v1.1.1, and its victory themes always play.
+  - **Battle transitions** (`-only-battle-transitions` and `-all-in-one`): the same [Teezgo V38](https://teezgo.github.io/Boundless-Black-2-Transitions-Patch/) as in r34, adapted to v1.1.1 here.
+  - Checked in an emulator (melonDS): the all-in-one starts and reaches the title menu with a v1.1.0 save. Not checked: anything after that, the music by ear, DraStic and real hardware. Back up your save first.
 - **r34 (v1.1.0):** A fix for the battle transitions. The other sixteen patches give the same ROMs as r33, whose files this replaces.
   - **Morty's VS banner** (`-only-battle-transitions` and `-all-in-one`): in his dark gym the banner was black, without its colours and portraits. The gym's darkness was drawn over it. The banner now shows normally and the gym stays dark.
   - Checked in an emulator (melonDS): Morty's banner at 1X, 2X, 3X and 5X, his gym after the battle, three other Gym Leader banners and the Azelf transition. With r33, 79 story battles and 18 PWT opponents started with the right transition, apart from Morty. Not checked: the music by ear, DraStic and real hardware.

@@ -1,0 +1,22 @@
+{
+ "release_schema": 1,
+ "patch": "BoundlessCollection-v1.1.1-r35-only-ball-changer.xdelta",
+ "patch_sha256": "eb0ab3755960fd717b6a5cc1abe42e8af5fa1441347ef9cc5443850210d1b606",
+ "patch_size": 799041,
+ "base_profile": "boundless-v1.1.1",
+ "base_sha256": "b6fc6b8919c280e16e68a9ad6d8244716f3c1dcd55ff1df4e58cc62b0ced191d",
+ "output_sha256": "2e5652e1938daee569967386f9c401dd89867a1effc5d6c0b4fb182aae42cc3b",
+ "round_trip": "verified byte-identical",
+ "development_build": false,
+ "features": [
+  "ball-changer"
+ ],
+ "patches": [
+  "arena-lo",
+  "heap1-size",
+  "pstatus-heap-size-hi",
+  "pstatus-heap-size-lo",
+  "ball-changer-command",
+  "ball-changer-text"
+ ]
+}
